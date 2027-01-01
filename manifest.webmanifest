@@ -1,0 +1,16 @@
+{
+ "name": "SKYVANT",
+ "short_name": "SKYVANT",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#050a12",
+ "theme_color": "#050a12",
+ "start_url": "./",
+ "icons": [
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ]
+}
